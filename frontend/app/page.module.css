@@ -1,0 +1,84 @@
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: #eee;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 720px;
+  width: 100%;
+  text-align: center;
+  padding: 2rem 1.5rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.3),
+              0 0 20px rgba(100, 200, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin: 0.5rem 0;
+  line-height: 1.2;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.subtitle {
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #ccc;
+  margin: 0.25rem 0 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+.description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin: 0 auto 2rem;
+  max-width: 600px;
+  color: #ddd;
+}
+
+.meta {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.metaItem {
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 0.5rem 1.5rem;
+  border-radius: 30px;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.error {
+  font-size: 1rem;
+  color: #fca;
+  margin-top: 1rem;
+}
+
+.loading {
+  font-size: 1.3rem;
+  color: #aaa;
+}
